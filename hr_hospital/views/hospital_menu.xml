@@ -1,0 +1,17 @@
+<odoo>
+
+  <menuitem id="hospital_main_menu"
+            name="hospital" sequence="300"/>
+
+  <menuitem id="hospital_menu_Patients"
+            parent="hospital_main_menu"
+            name="Patients" 
+			action="action_hospital_patient" 
+			sequence="100"/>
+
+  <menuitem id="hospital_menu_Doctors"
+            parent="hospital_main_menu"
+            name="Doctors" 
+			action="action_hospital_doctor"
+			sequence="900"/>
+</odoo>
