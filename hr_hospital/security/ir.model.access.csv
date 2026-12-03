@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access__hospital_patient__group_user,access__hospital_patient__group_user,model_hospital_patient,base.group_user,1,1,1,1
+access__hospital_doctor_group_user,access__hospital_doctor_group_user,model_hospital_doctor,base.group_user,1,1,1,1
+access__hospital_disease__group_user,access__hospital_disease__group_user,model_hospital_disease,base.group_user,1,1,1,1
+access__hospital_visit__group_user,access__hospital_visit__group_user,model_hospital_visit,base.group_user,1,1,1,1
