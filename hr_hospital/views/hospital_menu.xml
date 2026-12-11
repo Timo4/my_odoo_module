@@ -1,17 +1,41 @@
 <odoo>
 
-  <menuitem id="hospital_main_menu"
-            name="hospital" sequence="300"/>
+	<menuitem id="hospital_main_menu"
+            name="Лікарня" sequence="1"/>
 
-  <menuitem id="hospital_menu_Patients"
+	<menuitem id="hospital_menu_Patients"
             parent="hospital_main_menu"
-            name="Patients" 
+            name="Пацієнти" 
 			action="action_hospital_patient" 
-			sequence="100"/>
+			sequence="10"/>
 
-  <menuitem id="hospital_menu_Doctors"
+	<menuitem id="hospital_menu_Doctors"
             parent="hospital_main_menu"
-            name="Doctors" 
+            name="Лікарі" 
 			action="action_hospital_doctor"
-			sequence="900"/>
+			sequence="20"/>
+	
+	<menuitem id="hospital_menu_disease"
+            parent="hospital_main_menu"
+            name="Хвороби" 
+			action="action_hospital_disease"
+			sequence="30"/>
+			
+	<menuitem id="hospital_menu_visit"
+            parent="hospital_main_menu"
+            name="Візити" 
+			action="action_hospital_visit"
+			sequence="40"/>
+			
+	<menuitem id="hospital_menu_doctor_category"
+              parent="hospital_main_menu"
+			  name="Кваліфікація лікарів"
+              action="hospital_doctor_category_action"
+              sequence="50"/>
+
+    <menuitem id="hospital_menu_doctor_history"
+              parent="hospital_main_menu"
+			  name="Історія персональних лікарів"
+              action="hospital_doctor_history_action"
+              sequence="60"/>
 </odoo>
