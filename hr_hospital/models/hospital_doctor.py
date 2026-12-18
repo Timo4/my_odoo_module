@@ -16,10 +16,16 @@ class HospitalDoctor(models.Model):
     )
     
     user_id = fields.Many2one('res.users', string='Користувач системи')
+    
     is_intern = fields.Boolean(
         string='Лікар є інтерном', compute='_compute_is_intern', store=True,
     )
-    mentor_id = fields.Many2one('hospital.doctor', string='Ментор')
+    
+    mentor_id = fields.Many2one(
+        'hospital.doctor', string='Ментор',
+        domain="[('id', '!=', id), ('mentor_id', '=', False)]")
+        
+    intern_ids = fields.One2many('hospital.doctor', 'mentor_id', string='Інтерни')
 
     @api.depends('category_id.is_intern')
     def _compute_is_intern(self):
@@ -35,3 +41,17 @@ class HospitalDoctor(models.Model):
         for rec in self:
             if rec.mentor_id and rec.mentor_id.is_intern:
                 raise ValidationError('Ментором не може бути лікар, який сам є інтерном.')
+    
+    def action_create_visit(self):
+        self.ensure_one()
+        return {
+            'type': 'ir.actions.act_window',
+            'name': 'Запис до лікаря',
+            'res_model': 'hospital.visit',
+            'view_mode': 'form',
+            'target': 'new',
+            'context': {
+                'default_doctor_id': self.id,
+                'default_state': 'planned',
+            },
+        }

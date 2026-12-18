@@ -1,0 +1,126 @@
+<odoo>
+    
+	<record id="hospital_visit_view_calendar" model="ir.ui.view">
+		<field name="name">hospital.visit.calendar</field>
+		<field name="model">hospital.visit</field>
+		<field name="arch" type="xml">
+			<calendar string="Візити" date_start="visit_datetime" color="doctor_id"
+					  mode="month" quick_create="0">
+				<field name="patient_id"/>
+				<field name="doctor_id"/>
+				<field name="disease_id"/>
+			</calendar>
+		</field>
+	</record>
+	
+	<record id="hospital_visit_view_search" model="ir.ui.view">
+		<field name="name">hospital.visit.search</field>
+		<field name="model">hospital.visit</field>
+		<field name="arch" type="xml">
+			<search>
+				<field name="patient_id"/>
+				<field name="doctor_id"/>
+				<field name="disease_id"/>
+				<filter name="current_year" string="Поточний рік"
+						domain="[('visit_datetime', '&gt;=', context_today().strftime('%Y-01-01')),
+								 ('visit_datetime', '&lt;=', context_today().strftime('%Y-12-31'))]"/>
+				<group>
+					<filter name="group_state" string="Статус"
+							context="{'group_by': 'state'}"/>
+				</group>
+				<searchpanel>
+					<field name="doctor_id" string="Лікар" icon="fa-user-md"
+						   enable_counters="1"/>
+					 <field name="doctor_id" string="Лікар" icon="fa-user-md" enable_counters="1"/>
+				</searchpanel>
+			</search>
+		</field>
+	</record>
+	
+    <record id="view_hospital_visit_list" model="ir.ui.view">
+        <field name="name">hospital.visit.list</field>
+        <field name="model">hospital.visit</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="patient_id"/>
+                <field name="doctor_id"/>
+				 <field name="disease_id"/>
+            </list>
+        </field>
+    </record>
+	
+	<record id="hospital_visit_view_pivot" model="ir.ui.view">
+		<field name="name">hospital.visit.pivot</field>
+		<field name="model">hospital.visit</field>
+		<field name="arch" type="xml">
+			<pivot string="Візити за лікарями">
+				<field name="doctor_id" type="row"/>
+				<field name="state" type="col"/>
+				<field name="visit_datetime" interval="month" type="col"/>
+			</pivot>
+		</field>
+	</record>
+
+	<record id="hospital_visit_action_pivot" model="ir.actions.act_window">
+		<field name="name">Зведена таблиця візитів</field>
+		<field name="res_model">hospital.visit</field>
+		<field name="view_mode">pivot</field>
+		<field name="context">{'search_default_current_year': 1}</field>
+	</record>
+	
+	<record id="hospital_visit_view_graph" model="ir.ui.view">
+		<field name="name">hospital.visit.graph</field>
+		<field name="model">hospital.visit</field>
+		<field name="arch" type="xml">
+			<graph string="Візити по місяцях" type="bar" stacked="1">
+				<field name="visit_datetime" interval="month" type="row"/>
+				<field name="disease_id" type="col"/>
+			</graph>
+		</field>
+	</record>
+
+	<record id="hospital_visit_action_graph" model="ir.actions.act_window">
+		<field name="name">Візити по місяцях</field>
+		<field name="res_model">hospital.visit</field>
+		<field name="view_mode">graph</field>
+		<field name="context">{'search_default_current_year': 1}</field>
+	</record>
+
+    <record id="view_hospital_visit_form" model="ir.ui.view">
+        <field name="name">hospital.visit.form</field>
+        <field name="model">hospital.visit</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                <field name="state" widget="statusbar"
+                       statusbar_visible="draft,scheduled,done"/>
+				</header>
+				<sheet>
+                    <div class="oe_button_box" name="button_box">
+						<button name="action_open_same_disease_visits" type="object"
+								class="oe_stat_button" icon="fa-stethoscope"
+								invisible="not disease_id">
+							<field name="visit_same_disease_count" widget="statinfo"
+								   string="Візити з цією хворобою"/>
+						</button>
+					</div>
+					<group>
+                        <field name="patient_id"/>
+						<field name="doctor_id" readonly="state == 'done'"/>
+						<field name="disease_id" readonly="state == 'done'"/>
+						<field name="planned_datetime" readonly="state == 'done'"/>
+						<field name="visit_datetime" readonly="state == 'done'"/>	
+                    </group>
+                </sheet>
+				<chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_hospital_visit" model="ir.actions.act_window">
+        <field name="name">Візити</field>
+        <field name="res_model">hospital.visit</field>
+        <field name="view_mode">list,form,calendar,pivot,graph</field>
+    </record>
+
+</odoo>

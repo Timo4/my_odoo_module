@@ -1,0 +1,81 @@
+<odoo>
+
+    <!-- ===== Patient ===== -->
+    <record id="view_hospital_patient_list" model="ir.ui.view">
+        <field name="name">hospital.patient.list</field>
+        <field name="model">hospital.patient</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_hospital_patient_form" model="ir.ui.view">
+        <field name="name">hospital.patient.form</field>
+        <field name="model">hospital.patient</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+					<button name="action_create_visit" type="object"
+						string="Записати до лікаря" class="btn-primary"/>
+				</header>
+				<sheet>
+                   <div class="oe_button_box" name="button_box">
+						<button name="action_open_visit_history" type="object"
+							class="oe_stat_button" icon="fa-history">
+							<field name="visit_count" widget="statinfo"
+								string="Історія візитів"/>
+						</button>
+                </div>
+				   <group>
+						<group string="Основна інформація">
+							<field name="name"/>
+							<field name="phone"/>
+							<field name="personal_doctor_id"/>
+							<field name="insurance_policy"/>
+						</group>
+						<group string="Медичні дані">
+							<field name="blood_type"/>
+							<field name="gender"/>
+							<field name="birth_date"/>
+							<field name="age"/>
+						</group>
+					</group>
+					<notebook>
+						<page string="Історія персональних лікарів">
+							<field name="doctor_history_ids">
+								<list>
+									<field name="doctor_id"/>
+									<field name="appointment_date"/>
+									<field name="change_date"/>
+									<field name="active" column_invisible="True"/>
+								</list>
+							</field>
+						</page>
+					</notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+	
+	<record id="hospital_patient_view_search" model="ir.ui.view">
+		<field name="name">hospital.patient.search</field>
+		<field name="model">hospital.patient</field>
+		<field name="arch" type="xml">
+			<search>
+				<field name="name" string="ПІБ"/>
+				<field name="phone" string="Телефон"/>
+				<field name="name" string="ПІБ або телефон"
+					   filter_domain="['|', ('name', 'ilike', self), ('phone', 'ilike', self)]"/>
+			</search>
+		</field>
+	</record>
+
+    <record id="action_hospital_patient" model="ir.actions.act_window">
+        <field name="name">Пацієнти</field>
+        <field name="res_model">hospital.patient</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>

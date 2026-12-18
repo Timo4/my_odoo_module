@@ -1,0 +1,11 @@
+<odoo>
+	<record id="hospital_visit_action_cancel_overdue" model="ir.actions.server">
+		<field name="name">Скасувати протерміновані</field>
+		<field name="model_id" ref="model_hospital_visit"/>
+		<field name="state">code</field>
+		<field name="code">records.action_cancel_overdue()</field>
+		<field name="binding_model_id" ref="model_hospital_visit"/>
+		<field name="binding_type">action</field>
+		<field name="binding_view_types">list</field>
+	</record>
+</odoo>

@@ -25,6 +25,7 @@ class HospitalMedicInfo(models.AbstractModel):
         string='Стать',
     )
     birth_date = fields.Date(string='Дата народження')
+    phone = fields.Char(string='Телефон')
     age = fields.Integer(string='Вік', compute='_compute_age')
 
     @api.depends('birth_date')

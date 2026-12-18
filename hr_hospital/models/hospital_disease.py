@@ -15,9 +15,9 @@ class HospitalDisease(models.Model):
         'hospital.disease',
         string='Батьківська хвороба',
         index=True,
-        ondelete='restrict',
+        ondelete='cascade',
     )
-    parent_path = fields.Char(index=True)
+    parent_path = fields.Char(index=True, unaccent=False)
     child_ids = fields.One2many('hospital.disease', 'parent_id', string='Дочірні хвороби')
     complete_name = fields.Char(
         string='Повна назва',

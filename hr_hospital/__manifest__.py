@@ -8,6 +8,7 @@
 
     'depends': [
         'base',
+        'mail',
     ],
 
     'external_dependencies': {
@@ -20,15 +21,25 @@
      
         'security/ir.model.access.csv',
         
-        'views/hospital_views.xml',
+        'views/hospital_disease_views.xml',
+        'views/hospital_visit_views.xml',
+        'data/hospital_visit_actions.xml',
+        'data/hospital_visit_cron.xml',
+        'views/hospital_patient_views.xml',
+        'views/hospital_doctor_views.xml',
+        'views/hospital_doctor_category_views.xml',
+        'views/hospital_doctor_history_views.xml',
         'views/hospital_menu.xml',
         
-        'wizard/wizard_views.xml',
+        'wizard/mass_reassign_doctor_wizard_views.xml',
+        'wizard/visit_report_wizard_views.xml',
+        'wizard/disease_report_wizard_views.xml',
        
     ],
     'demo': [
         'data/hospital.doctor.history.csv',
         'data/hospital.visit.csv',
+        'data/hospital.doctor.csv',
     ],
 
     'installable': True,

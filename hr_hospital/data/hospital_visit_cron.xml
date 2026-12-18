@@ -1,0 +1,14 @@
+<odoo>
+    <data noupdate="1">
+        <record id="hospital_visit_cron_cancel_overdue" model="ir.cron">
+            <field name="name">Візити: скасувати протерміновані</field>
+            <field name="model_id" ref="model_hospital_visit"/>
+            <field name="state">code</field>
+            <field name="code">model.cron_cancel_overdue()</field>
+            <field name="user_id" ref="base.user_root"/>
+            <field name="interval_number">1</field>
+            <field name="interval_type">days</field>
+            <field name="active" eval="True"/>
+        </record>
+    </data>
+</odoo>
