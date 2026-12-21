@@ -84,10 +84,24 @@
 		<field name="arch" type="xml">
 			<kanban default_group_by="category_id" quick_create="0">
 				<templates>
+					<t t-name="menu">
+						<a role="menuitem" type="open" class="dropdown-item">Редагувати</a>
+						<a role="menuitem" type="object" name="action_create_visit"
+						   class="dropdown-item">Записати на візит</a>
+						<a t-if="widget.deletable" role="menuitem" type="delete"
+						   class="dropdown-item">Видалити</a>
+					</t>
+					
 					<t t-name="card">
 						<field name="name" class="fw-bold fs-5"/>
+						<field name="category_id" class="text-muted"/>
 						<div t-if="record.mentor_id.raw_value" class="text-muted">
 							Ментор: <field name="mentor_id"/>
+						</div>
+						
+						<div t-if="record.intern_ids.raw_value.length" class="mt-2">
+							<span class="fw-bold">Інтерни:</span>
+							<field name="intern_ids" widget="many2many_tags"/>
 						</div>
 						<footer>
 							<button name="action_create_visit" type="object"

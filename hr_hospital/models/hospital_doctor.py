@@ -26,6 +26,10 @@ class HospitalDoctor(models.Model):
         domain="[('id', '!=', id), ('mentor_id', '=', False)]")
         
     intern_ids = fields.One2many('hospital.doctor', 'mentor_id', string='Інтерни')
+    
+    visit_ids = fields.One2many('hospital.visit', 'doctor_id', string='Візити')
+    patient_ids = fields.One2many(
+        'hospital.patient', 'personal_doctor_id', string='Пацієнти')
 
     @api.depends('category_id.is_intern')
     def _compute_is_intern(self):

@@ -9,6 +9,7 @@
     'depends': [
         'base',
         'mail',
+        'web',
     ],
 
     'external_dependencies': {
@@ -30,6 +31,8 @@
         'views/hospital_doctor_category_views.xml',
         'views/hospital_doctor_history_views.xml',
         'views/hospital_menu.xml',
+        
+        'report/hospital_doctor_report.xml',
         
         'wizard/mass_reassign_doctor_wizard_views.xml',
         'wizard/visit_report_wizard_views.xml',

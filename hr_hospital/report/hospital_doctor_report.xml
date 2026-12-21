@@ -1,0 +1,110 @@
+<odoo>
+
+    <record id="paperformat_hospital_doctor" model="report.paperformat">
+        <field name="name">A4: картка лікаря</field>
+        <field name="format">A4</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">40</field>
+        <field name="margin_bottom">20</field>
+        <field name="margin_left">10</field>
+        <field name="margin_right">10</field>
+        <field name="header_spacing">35</field>
+        <field name="dpi">90</field>
+    </record>
+
+    <template id="report_hospital_doctor">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="doctor">
+                <div class="header">
+                    <table class="table-borderless" style="width: 100%; border-bottom: 1px solid #555;">
+                        <tr>
+                            <td style="width: 35%;">
+                                <img t-if="res_company.logo" t-att-src="image_data_uri(res_company.logo)"
+                                     style="max-height: 70px; max-width: 220px;" alt="Логотип"/>
+                            </td>
+                            <td class="text-end">
+                                <strong t-field="res_company.name"/>
+                                <div>
+                                    <span t-field="res_company.street"/>
+                                    <span t-field="res_company.city"/>
+                                </div>
+                                <div t-if="res_company.phone">Тел.: <span t-field="res_company.phone"/></div>
+                                <div t-if="res_company.email" t-field="res_company.email"/>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="article" t-att-data-oe-model="doctor._name" t-att-data-oe-id="doctor.id">
+                    <div class="page">
+                        <h2 t-field="doctor.name"/>
+                        <h4>Спеціальність: <span t-out="doctor.category_id.display_name or '—'"/></h4>
+                        <h5 class="mt-4">Історія візитів</h5>
+                        <table class="table table-sm table-bordered">
+                            <thead>
+                                <tr><th>Дата та час</th><th>Пацієнт</th><th>Хвороба</th><th>Статус</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="doctor.visit_ids.sorted('planned_datetime', reverse=True)"
+                                    t-as="visit" style="page-break-inside: avoid;">
+                                    <td><span t-field="visit.planned_datetime"/></td>
+                                    <td><span t-field="visit.patient_id.name"/></td>
+                                    <td><span t-out="visit.disease_id.display_name or ''"/></td>
+                                    <t t-set="color" t-value="{'planned': '#ffd54f', 'done': '#81c784',
+                                                               'cancelled': '#e57373'}[visit.state]"/>
+                                    <td t-attf-style="background-color: #{color};">
+                                        <span t-field="visit.state"/>
+                                    </td>
+                                </tr>
+                                <tr t-if="not doctor.visit_ids">
+                                    <td colspan="4">Візитів немає</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <h5 class="mt-4">Пацієнти лікаря</h5>
+                        <table class="table table-sm table-bordered">
+                            <thead>
+                                <tr><th>ПІБ</th><th>Стать</th><th>Дата народження</th><th>Телефон</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="doctor.patient_ids.sorted(lambda p: p.name or '')"
+                                    t-as="patient" style="page-break-inside: avoid;">
+                                    <td><span t-field="patient.name"/></td>
+                                    <td><span t-field="patient.gender"/></td>
+                                    <td><span t-field="patient.birth_date"/></td>
+                                    <td><span t-field="patient.phone"/></td>
+                                </tr>
+                                <tr t-if="not doctor.patient_ids">
+                                    <td colspan="4">Пацієнтів немає</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="footer">
+                    <table class="table-borderless" style="width: 100%; border-top: 1px solid #555;">
+                        <tr>
+                            <td>
+                                Надруковано:
+                                <span t-out="context_timestamp(datetime.datetime.now()).strftime('%d.%m.%Y %H:%M')"/>
+                            </td>
+                            <td class="text-end"><span t-field="res_company.city"/></td>
+                        </tr>
+                    </table>
+                </div>
+            </t>
+        </t>
+    </template>
+
+    <record id="action_report_hospital_doctor" model="ir.actions.report">
+        <field name="name">Картка лікаря</field>
+        <field name="model">hospital.doctor</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">hr_hospital.report_hospital_doctor</field>
+        <field name="print_report_name">'Лікар - %s' % object.name</field>
+        <field name="paperformat_id" ref="paperformat_hospital_doctor"/>
+        <field name="binding_model_id" ref="model_hospital_doctor"/>
+        <field name="binding_type">report</field>
+    </record>
+
+</odoo>
