@@ -27,7 +27,7 @@ class HospitalDisease(models.Model):
 
     # 4.2
     def write(self, vals):
-         """Забороняє циклічні залежності між хворобами."""
+        """Забороняє циклічні залежності між хворобами."""
         if vals.get('parent_id'):
             ancestors = self.browse(vals['parent_id'])
             parent = ancestors

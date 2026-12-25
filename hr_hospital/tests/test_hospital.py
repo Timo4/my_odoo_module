@@ -94,5 +94,11 @@ class TestHospital(TransactionCase):
             visits.with_user(self.doctor_user).search(all_three), own + interns)
         self.assertEqual(
             visits.with_user(self.intern_user).search(all_three), interns)
+        values = {'patient_id': self.patient.id,
+                  'planned_datetime': '2027-01-11 10:00:00'}
+        intern_visits = visits.with_user(self.intern_user)
+        self.assertTrue(intern_visits.create({**values, 'doctor_id': self.intern.id}))
+        with self.assertRaises(AccessError):
+            intern_visits.create({**values, 'doctor_id': self.other_doctor.id})
         with self.assertRaises(AccessError):
             foreign.with_user(self.doctor_user).write({'state': 'cancelled'})

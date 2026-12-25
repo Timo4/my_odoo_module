@@ -18,7 +18,7 @@
             <form>
                 <header>
 					<button name="action_create_visit" type="object"
-						string="Записати до лікаря" class="btn-primary" groups="hr_hospital.group_hospital_doctor"/>
+						string="Записати до лікаря" class="btn-primary" groups="hr_hospital.group_hospital_intern"/>
 				</header>
 				<sheet>
                    <div class="oe_button_box" name="button_box">
