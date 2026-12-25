@@ -17,7 +17,7 @@
             <form>
                 <header>
 					<button name="action_create_visit" type="object"
-                        string="Записати на візит" class="btn-primary"/>
+                        string="Записати на візит" class="btn-primary" groups="hr_hospital.group_hospital_doctor"/>
 				</header>
 				<sheet>
                     <group>
@@ -87,7 +87,7 @@
 					<t t-name="menu">
 						<a role="menuitem" type="open" class="dropdown-item">Редагувати</a>
 						<a role="menuitem" type="object" name="action_create_visit"
-						   class="dropdown-item">Записати на візит</a>
+						   class="dropdown-item" groups="hr_hospital.group_hospital_doctor">Записати на візит</a>
 						<a t-if="widget.deletable" role="menuitem" type="delete"
 						   class="dropdown-item">Видалити</a>
 					</t>
@@ -105,7 +105,7 @@
 						</div>
 						<footer>
 							<button name="action_create_visit" type="object"
-									class="btn btn-primary btn-sm">
+									class="btn btn-primary btn-sm" groups="hr_hospital.group_hospital_doctor">
 								Записати на візит
 							</button>
 						</footer>

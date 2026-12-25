@@ -18,7 +18,7 @@
             <form>
                 <header>
 					<button name="action_create_visit" type="object"
-						string="Записати до лікаря" class="btn-primary"/>
+						string="Записати до лікаря" class="btn-primary" groups="hr_hospital.group_hospital_doctor"/>
 				</header>
 				<sheet>
                    <div class="oe_button_box" name="button_box">
@@ -34,6 +34,7 @@
 							<field name="phone"/>
 							<field name="personal_doctor_id"/>
 							<field name="insurance_policy"/>
+							<field name="user_id"/>
 						</group>
 						<group string="Медичні дані">
 							<field name="blood_type"/>

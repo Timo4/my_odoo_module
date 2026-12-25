@@ -1,6 +1,6 @@
 id,name,parent_id:id
-h_disease_1,Інфекційні,
-h_disease_2,Вірусні,h_disease_1
-h_disease_3,Грип,h_disease_2
-h_disease_4,Бактеріальні,h_disease_1
-h_disease_5,Ангіна,h_disease_4
+h_disease_1,Infectious,
+h_disease_2,Viral,h_disease_1
+h_disease_3,Influenza,h_disease_2
+h_disease_4,Bacterial,h_disease_1
+h_disease_5,Tonsillitis,h_disease_4

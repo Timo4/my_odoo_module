@@ -1,13 +1,8 @@
-id,patient_id:id,doctor_id:id,disease_id:id,planned_datetime,visit_datetime,state,summary
-h_visit_1,h_patient_1,h_doctor_1,h_disease_1,2026-12-15 10:00:00,,planned,
-h_visit_2,h_patient_2,h_doctor_2,h_disease_2,2026-12-16 11:30:00,,planned,
-h_visit_3,h_patient_1,h_doctor_1,h_disease_1,2026-11-20 09:00:00,2026-11-20 09:10:00,done,"<p>Стан стабільний, призначено лікування.</p>"
-h_visit_4,h_patient_2,h_doctor_2,h_disease_2,2026-11-25 14:00:00,2026-11-25 14:05:00,done,"<p>Контрольний огляд, скарг немає.</p>"
-h_visit_5,h_patient_1,h_doctor_2,,2026-12-01 12:00:00,,cancelled,
-h_visit_6,h_patient_2,h_doctor_1,,2026-12-03 16:00:00,,cancelled,
-h_visit_7,h_patient_1,h_doctor_1,h_disease_1,2026-07-14 09:00:00,done,
-h_visit_8,h_patient_2,h_doctor_1,h_disease_2,2026-08-20 10:30:00,done,
-h_visit_9,h_patient_3,h_doctor_2,h_disease_1,2026-09-08 11:00:00,cancel,
-h_visit_10,h_patient_1,h_doctor_2,h_disease_3,2026-10-15 14:00:00,done,
-h_visit_11,h_patient_2,h_doctor_1,h_disease_3,2026-11-26 09:30:00,done,
-h_visit_12,h_patient_3,h_doctor_2,h_disease_2,2026-12-23 15:00:00,scheduled,
+id,patient_id:id,doctor_id:id,disease_id:id,planned_datetime,visit_datetime,state
+visit_demo_1,patient_demo_1,doctor_demo_1,h_disease_3,2027-01-11 10:00:00,,planned
+visit_demo_2,patient_demo_2,doctor_demo_2,h_disease_3,2027-01-12 10:00:00,,planned
+visit_demo_3,patient_demo_1,doctor_demo_intern_1,h_disease_3,2027-01-13 10:00:00,,planned
+visit_demo_4,patient_demo_2,doctor_demo_intern_2,h_disease_3,2027-01-14 10:00:00,,planned
+visit_demo_5,patient_demo_2,doctor_demo_1,h_disease_3,2027-01-15 10:00:00,,planned
+visit_demo_6,patient_demo_1,doctor_demo_2,h_disease_3,2027-01-16 10:00:00,2026-12-01 10:00:00,done
+visit_demo_7,patient_demo_2,doctor_demo_3,h_disease_3,2027-01-17 10:00:00,,planned

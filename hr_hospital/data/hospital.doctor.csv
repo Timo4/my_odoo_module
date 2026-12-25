@@ -1,3 +1,7 @@
-id,name,category_id,mentor_id
-doctor_demo_intern_1,Іваненко Олексій Петрович,intern,doctor_demo_1
-doctor_demo_intern_2,Коваленко Марія Сергіївна,intern,doctor_demo_2
+id,name,category_id:id,mentor_id:id,user_id:id
+doctor_demo_1,Петренко Ірина,hd_category_2,,user_demo_doctor
+doctor_demo_2,Сидоренко Павло,hd_category_3,,
+doctor_demo_3,Мельник Олена,hd_category_2,,user_demo_manager
+doctor_demo_4,Бондар Андрій,hd_category_3,,user_demo_admin
+doctor_demo_intern_1,Іваненко Олексій,hd_category_1,doctor_demo_1,user_demo_intern
+doctor_demo_intern_2,Коваленко Марія,hd_category_1,doctor_demo_2,

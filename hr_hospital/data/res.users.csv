@@ -1,0 +1,7 @@
+id,name,login,password,group_ids:id
+user_demo_patient,Демо Пацієнт,demo_patient,demo_patient,group_hospital_patient
+user_demo_intern,Демо Інтерн,demo_intern,demo_intern,group_hospital_intern
+user_demo_doctor,Демо Лікар,demo_doctor,demo_doctor,group_hospital_doctor
+user_demo_manager,Демо Менеджер,demo_manager,demo_manager,group_hospital_manager
+user_demo_admin,Демо Адміністратор,demo_admin,demo_admin,group_hospital_admin
+user_demo_internal,Демо Внутрішній,demo_internal,demo_internal,base.group_user

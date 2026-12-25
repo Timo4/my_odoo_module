@@ -16,6 +16,8 @@ class HospitalPatient(models.Model):
     insurance_policy = fields.Char(string='Номер страхового поліса', size=20)
 
     visit_count = fields.Integer(compute='_compute_visit_count')
+    
+    user_id = fields.Many2one('res.users', string='Користувач системи')
 
     def _compute_visit_count(self):
         data = self.env['hospital.visit']._read_group(

@@ -1,4 +1,4 @@
-"id","name","sequence"
-"hd_category_1","Лікар-інтерн",1
-"hd_category_2","Лікар-спеціаліст",2
-"hd_category_3","Лікар вищої категорії",3
+"id","name","sequence","is_intern"
+"hd_category_1","Лікар-інтерн",1,1
+"hd_category_2","Лікар-спеціаліст",2,0
+"hd_category_3","Лікар вищої категорії",3,0

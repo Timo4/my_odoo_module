@@ -4,7 +4,7 @@
 		<field name="name">hospital.visit.calendar</field>
 		<field name="model">hospital.visit</field>
 		<field name="arch" type="xml">
-			<calendar string="Візити" date_start="visit_datetime" color="doctor_id"
+			<calendar string="Visits" date_start="visit_datetime" color="doctor_id"
 					  mode="month" quick_create="0">
 				<field name="patient_id"/>
 				<field name="doctor_id"/>
@@ -21,17 +21,17 @@
 				<field name="patient_id"/>
 				<field name="doctor_id"/>
 				<field name="disease_id"/>
-				<filter name="current_year" string="Поточний рік"
+				<filter name="current_year" string="Current year"
 						domain="[('visit_datetime', '&gt;=', context_today().strftime('%Y-01-01')),
 								 ('visit_datetime', '&lt;=', context_today().strftime('%Y-12-31'))]"/>
 				<group>
-					<filter name="group_state" string="Статус"
+					<filter name="group_state" string="Status"
 							context="{'group_by': 'state'}"/>
 				</group>
 				<searchpanel>
-					<field name="doctor_id" string="Лікар" icon="fa-user-md"
+					<field name="doctor_id" string="Doctor" icon="fa-user-md"
 						   enable_counters="1"/>
-					 <field name="doctor_id" string="Лікар" icon="fa-user-md" enable_counters="1"/>
+					 <field name="doctor_id" string="Doctor" icon="fa-user-md" enable_counters="1"/>
 				</searchpanel>
 			</search>
 		</field>
@@ -53,7 +53,7 @@
 		<field name="name">hospital.visit.pivot</field>
 		<field name="model">hospital.visit</field>
 		<field name="arch" type="xml">
-			<pivot string="Візити за лікарями">
+			<pivot string="Visits by doctor">
 				<field name="doctor_id" type="row"/>
 				<field name="state" type="col"/>
 				<field name="visit_datetime" interval="month" type="col"/>
@@ -62,7 +62,7 @@
 	</record>
 
 	<record id="hospital_visit_action_pivot" model="ir.actions.act_window">
-		<field name="name">Зведена таблиця візитів</field>
+		<field name="name">Visit pivot table</field>
 		<field name="res_model">hospital.visit</field>
 		<field name="view_mode">pivot</field>
 		<field name="context">{'search_default_current_year': 1}</field>
@@ -72,7 +72,7 @@
 		<field name="name">hospital.visit.graph</field>
 		<field name="model">hospital.visit</field>
 		<field name="arch" type="xml">
-			<graph string="Візити по місяцях" type="bar" stacked="1">
+			<graph string="Visits by month" type="bar" stacked="1">
 				<field name="visit_datetime" interval="month" type="row"/>
 				<field name="disease_id" type="col"/>
 			</graph>
@@ -80,7 +80,7 @@
 	</record>
 
 	<record id="hospital_visit_action_graph" model="ir.actions.act_window">
-		<field name="name">Візити по місяцях</field>
+		<field name="name">Visits by month</field>
 		<field name="res_model">hospital.visit</field>
 		<field name="view_mode">graph</field>
 		<field name="context">{'search_default_current_year': 1}</field>
@@ -101,7 +101,7 @@
 								class="oe_stat_button" icon="fa-stethoscope"
 								invisible="not disease_id">
 							<field name="visit_same_disease_count" widget="statinfo"
-								   string="Візити з цією хворобою"/>
+								   string="Visits with this disease"/>
 						</button>
 					</div>
 					<group>
@@ -118,7 +118,7 @@
     </record>
 
     <record id="action_hospital_visit" model="ir.actions.act_window">
-        <field name="name">Візити</field>
+        <field name="name">Visits</field>
         <field name="res_model">hospital.visit</field>
         <field name="view_mode">list,form,calendar,pivot,graph</field>
     </record>

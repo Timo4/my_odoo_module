@@ -1,0 +1,3 @@
+id,name,personal_doctor_id:id,user_id:id
+patient_demo_1,Шевченко Тарас,doctor_demo_2,user_demo_patient
+patient_demo_2,Франко Леся,doctor_demo_1,
