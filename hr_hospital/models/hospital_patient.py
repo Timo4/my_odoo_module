@@ -13,7 +13,7 @@ class HospitalPatient(models.Model):
         'hospital.doctor.history', 'patient_id', string='Історія персональних лікарів',
     )
 
-    insurance_policy = fields.Char(string='Номер страхового поліса', size=20)
+    policy_number = fields.Char(string='Номер страхового поліса', size=20)
 
     visit_count = fields.Integer(compute='_compute_visit_count')
     

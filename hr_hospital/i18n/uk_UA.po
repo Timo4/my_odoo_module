@@ -706,7 +706,7 @@ msgid "Новий лікар"
 msgstr ""
 
 #. module: hr_hospital
-#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__insurance_policy
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__policy_number
 msgid "Номер страхового поліса"
 msgstr ""
 

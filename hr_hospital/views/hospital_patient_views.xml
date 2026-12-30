@@ -33,7 +33,7 @@
 							<field name="name"/>
 							<field name="phone"/>
 							<field name="personal_doctor_id"/>
-							<field name="insurance_policy"/>
+							<field name="policy_number"/>
 							<field name="user_id"/>
 						</group>
 						<group string="Медичні дані">
