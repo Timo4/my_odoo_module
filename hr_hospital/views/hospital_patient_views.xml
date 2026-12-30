@@ -35,6 +35,7 @@
 							<field name="personal_doctor_id"/>
 							<field name="policy_number"/>
 							<field name="policy_number_note"/>
+							<field name="first_visit_date"/>
 							<field name="user_id"/>
 						</group>
 						<group string="Медичні дані">

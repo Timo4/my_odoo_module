@@ -17,6 +17,7 @@ class HospitalPatient(models.Model):
     policy_number_note = fields.Char(string='Початкове значення поліса')
 
     visit_count = fields.Integer(compute='_compute_visit_count')
+    first_visit_date = fields.Date(string='Дата першого візиту')
     
     user_id = fields.Many2one('res.users', string='Користувач системи')
 
