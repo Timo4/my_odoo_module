@@ -7,7 +7,7 @@
     'website': 'https://github.com/Timo4/my_odoo_module',
     'category': 'Customizations',
     'license': 'OPL-1',
-    'version': '19.0.3.0.0',
+    'version': '19.0.1.0.0',
     'images': ['static/description/banner.png'],
     'application': True,
 
