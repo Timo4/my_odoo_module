@@ -1,0 +1,877 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hr_hospital
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 11:56+0000\n"
+"PO-Revision-Date: 2026-12-25 11:56+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: hr_hospital
+#: model:ir.actions.report,print_report_name:hr_hospital.action_report_hospital_doctor
+msgid "'Лікар - %s' % object.name"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_doctor_view_kanban
+msgid "<span class=\"fw-bold\">Інтерни:</span>"
+msgstr ""
+
+#. module: hr_hospital
+#. odoo-python
+#: code:addons/hr_hospital/models/hospital_disease.py:0
+msgid ""
+"A disease cannot be its own parent and circular dependencies are not "
+"allowed."
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_doctor__blood_type__a_pos
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_medic_info__blood_type__a_pos
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_patient__blood_type__a_pos
+msgid "A(II) Rh+"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_doctor__blood_type__a_neg
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_medic_info__blood_type__a_neg
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_patient__blood_type__a_neg
+msgid "A(II) Rh-"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_doctor__blood_type__ab_pos
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_medic_info__blood_type__ab_pos
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_patient__blood_type__ab_pos
+msgid "AB(IV) Rh+"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_doctor__blood_type__ab_neg
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_medic_info__blood_type__ab_neg
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_patient__blood_type__ab_neg
+msgid "AB(IV) Rh-"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__active
+msgid "Active"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_doctor__blood_type__b_pos
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_medic_info__blood_type__b_pos
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_patient__blood_type__b_pos
+msgid "B(III) Rh+"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_doctor__blood_type__b_neg
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_medic_info__blood_type__b_neg
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_patient__blood_type__b_neg
+msgid "B(III) Rh-"
+msgstr ""
+
+#. module: hr_hospital
+#: model:hospital.disease,name:hr_hospital.h_disease_4
+msgid "Bacterial"
+msgstr "Бактеріальні"
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease__child_ids
+msgid "Child diseases"
+msgstr "Дочірні хвороби"
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease__create_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease_report_wizard__create_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__create_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_category__create_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_history__create_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__create_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__create_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_mass_reassign_doctor_wizard__create_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_visit_report_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease__create_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease_report_wizard__create_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__create_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_category__create_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_history__create_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__create_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__create_date
+#: model:ir.model.fields,field_description:hr_hospital.field_mass_reassign_doctor_wizard__create_date
+#: model:ir.model.fields,field_description:hr_hospital.field_visit_report_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_visit_view_search
+msgid "Current year"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__description
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__description
+msgid "Description"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model,name:hr_hospital.model_hospital_disease
+#: model:ir.ui.menu,name:hr_hospital.hospital_menu_disease
+msgid "Diseases"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease__display_name
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease_report_wizard__display_name
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__display_name
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_category__display_name
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_history__display_name
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_medic_info__display_name
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__display_name
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__display_name
+#: model:ir.model.fields,field_description:hr_hospital.field_mass_reassign_doctor_wizard__display_name
+#: model:ir.model.fields,field_description:hr_hospital.field_visit_report_wizard__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_visit_view_search
+msgid "Doctor"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.ui.menu,name:hr_hospital.hospital_menu_doctor_category
+msgid "Doctor qualifications"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.ui.menu,name:hr_hospital.hospital_menu_Doctors
+msgid "Doctors"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease__complete_name
+msgid "Full name"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.ui.menu,name:hr_hospital.hospital_main_menu
+msgid "Hospital"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease__id
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease_report_wizard__id
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__id
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_category__id
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_history__id
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_medic_info__id
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__id
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__id
+#: model:ir.model.fields,field_description:hr_hospital.field_mass_reassign_doctor_wizard__id
+#: model:ir.model.fields,field_description:hr_hospital.field_visit_report_wizard__id
+msgid "ID"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,help:hr_hospital.field_hospital_visit__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,help:hr_hospital.field_hospital_visit__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: hr_hospital
+#: model:hospital.disease,name:hr_hospital.h_disease_1
+msgid "Infectious"
+msgstr "Інфекційні"
+
+#. module: hr_hospital
+#: model:hospital.disease,name:hr_hospital.h_disease_3
+msgid "Influenza"
+msgstr "Грип"
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease__write_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease_report_wizard__write_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__write_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_category__write_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_history__write_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__write_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__write_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_mass_reassign_doctor_wizard__write_uid
+#: model:ir.model.fields,field_description:hr_hospital.field_visit_report_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease__write_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease_report_wizard__write_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__write_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_category__write_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_history__write_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__write_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__write_date
+#: model:ir.model.fields,field_description:hr_hospital.field_mass_reassign_doctor_wizard__write_date
+#: model:ir.model.fields,field_description:hr_hospital.field_visit_report_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease__name
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__name
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__name
+msgid "Name"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,help:hr_hospital.field_hospital_visit__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,help:hr_hospital.field_hospital_visit__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_doctor__blood_type__o_pos
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_medic_info__blood_type__o_pos
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_patient__blood_type__o_pos
+msgid "O(I) Rh+"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_doctor__blood_type__o_neg
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_medic_info__blood_type__o_neg
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_patient__blood_type__o_neg
+msgid "O(I) Rh-"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease__parent_path
+msgid "Parent Path"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease__parent_id
+msgid "Parent disease"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.ui.menu,name:hr_hospital.hospital_menu_Patients
+msgid "Patients"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.ui.menu,name:hr_hospital.hospital_menu_doctor_history
+msgid "Personal doctor history"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_visit_view_search
+msgid "Status"
+msgstr ""
+
+#. module: hr_hospital
+#: model:hospital.disease,name:hr_hospital.h_disease_5
+msgid "Tonsillitis"
+msgstr "Ангіна"
+
+#. module: hr_hospital
+#: model:hospital.disease,name:hr_hospital.h_disease_2
+msgid "Viral"
+msgstr "Вірусні"
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__visit_count
+msgid "Visit Count"
+msgstr "Кількість візитів"
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__visit_same_disease_count
+msgid "Visit Same Disease Count"
+msgstr "Кількість візитів з цією хворобою"
+
+#. module: hr_hospital
+#: model:ir.actions.act_window,name:hr_hospital.hospital_visit_action_pivot
+msgid "Visit pivot table"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.act_window,name:hr_hospital.action_hospital_visit
+#: model:ir.ui.menu,name:hr_hospital.hospital_menu_visit
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_visit_view_calendar
+msgid "Visits"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_visit_view_pivot
+msgid "Visits by doctor"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.act_window,name:hr_hospital.hospital_visit_action_graph
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_visit_view_graph
+msgid "Visits by month"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.view_hospital_visit_form
+msgid "Visits with this disease"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model,name:hr_hospital.model_hospital_doctor
+msgid "doctor"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model,name:hr_hospital.model_hospital_patient
+msgid "patient"
+msgstr ""
+
+#. module: hr_hospital
+#: model:res.groups,name:hr_hospital.group_hospital_intern
+msgid "Інтерн"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__intern_ids
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_doctor_view_search
+#: model_terms:ir.ui.view,arch_db:hr_hospital.view_hospital_doctor_form
+msgid "Інтерни"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+#: model_terms:ir.ui.view,arch_db:hr_hospital.view_hospital_patient_form
+msgid "Історія візитів"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.act_window,name:hr_hospital.hospital_doctor_history_action
+#: model:ir.model,name:hr_hospital.model_hospital_doctor_history
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__doctor_history_ids
+#: model_terms:ir.ui.view,arch_db:hr_hospital.view_hospital_patient_form
+msgid "Історія персональних лікарів"
+msgstr ""
+
+#. module: hr_hospital
+#: model:res.groups,name:hr_hospital.group_hospital_admin
+msgid "Адміністратор"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_history__active
+msgid "Активний"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_doctor_history_view_search
+msgid "Архівовані"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_doctor_view_kanban
+msgid "Видалити"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model,name:hr_hospital.model_hospital_visit
+msgid "Візит пацієнта"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__visit_ids
+msgid "Візити"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.server,name:hr_hospital.hospital_visit_cron_cancel_overdue_ir_actions_server
+msgid "Візити: скасувати протерміновані"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Візитів немає"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__age
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_medic_info__age
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__age
+msgid "Вік"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__blood_type
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_medic_info__blood_type
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__blood_type
+msgid "Група крові"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_mass_reassign_doctor_wizard__change_date
+msgid "Дата зміни"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_history__change_date
+msgid "Дата зміни лікаря"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.constraint,message:hr_hospital.constraint_hospital_doctor_history_check_dates
+msgid "Дата зміни лікаря не може бути раніше дати призначення!"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__birth_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_medic_info__birth_date
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__birth_date
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Дата народження"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_history__appointment_date
+msgid "Дата призначення"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Дата та час"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__visit_datetime
+msgid "Дата та час візиту"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.view_hospital_disease_form
+msgid "Дочірні хвороби"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__summary
+msgid "Епікриз"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_doctor__gender__female
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_medic_info__gender__female
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_patient__gender__female
+msgid "Жінка"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease_report_wizard__date_from
+msgid "З"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_visit__state__done
+msgid "Завершено"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.view_hospital_patient_form
+msgid "Записати до лікаря"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_doctor_view_kanban
+#: model_terms:ir.ui.view,arch_db:hr_hospital.view_hospital_doctor_form
+msgid "Записати на візит"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__planned_datetime
+msgid "Запланована дата та час"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_visit__state__planned
+msgid "Заплановано"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_disease_view_search
+msgid "Захворювання"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.act_window,name:hr_hospital.visit_report_wizard_action_doctor
+#: model:ir.actions.act_window,name:hr_hospital.visit_report_wizard_action_patient
+msgid "Звіт по візитах"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model,name:hr_hospital.model_visit_report_wizard
+msgid "Звіт по візитах пацієнтів"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.act_window,name:hr_hospital.hospital_disease_report_wizard_action
+#: model:ir.model,name:hr_hospital.model_hospital_disease_report_wizard
+msgid "Звіт по хворобах за місяць"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.report,name:hr_hospital.action_report_hospital_doctor
+msgid "Картка лікаря"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_category__is_intern
+msgid "Категорія інтернів"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__category_id
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_doctor_view_search
+msgid "Кваліфікація"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.constraint,message:hr_hospital.constraint_hospital_doctor_category_name_unique
+msgid "Кваліфікація з такою назвою вже існує!"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.act_window,name:hr_hospital.hospital_doctor_category_action
+#: model:ir.model,name:hr_hospital.model_hospital_doctor_category
+msgid "Кваліфікація лікарів"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__user_id
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__user_id
+msgid "Користувач системи"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_visit_report_wizard__date_to
+msgid "Кінець періоду"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_visit_report_wizard__only_done
+msgid "Лише завершені візити"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Логотип"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_history__doctor_id
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__doctor_id
+#: model:res.groups,name:hr_hospital.group_hospital_doctor
+msgid "Лікар"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__is_intern
+msgid "Лікар є інтерном"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.module.category,name:hr_hospital.module_category_hospital
+msgid "Лікарня"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.act_window,name:hr_hospital.action_hospital_doctor
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease_report_wizard__doctor_ids
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_category__doctor_ids
+#: model:ir.model.fields,field_description:hr_hospital.field_visit_report_wizard__doctor_ids
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_doctor_category_view_form
+msgid "Лікарі"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model,name:hr_hospital.model_mass_reassign_doctor_wizard
+msgid "Масове перевизначення персонального лікаря"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model,name:hr_hospital.model_hospital_medic_info
+#: model_terms:ir.ui.view,arch_db:hr_hospital.view_hospital_doctor_form
+#: model_terms:ir.ui.view,arch_db:hr_hospital.view_hospital_patient_form
+msgid "Медичні дані"
+msgstr ""
+
+#. module: hr_hospital
+#: model:res.groups,name:hr_hospital.group_hospital_manager
+msgid "Менеджер"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__mentor_id
+msgid "Ментор"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_doctor_view_kanban
+msgid "Ментор:"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_doctor_view_search
+msgid "Ментори"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Надруковано:"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_category__name
+msgid "Назва"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_mass_reassign_doctor_wizard__doctor_id
+msgid "Новий лікар"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__insurance_policy
+msgid "Номер страхового поліса"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.view_hospital_patient_form
+msgid "Основна інформація"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_patient_view_search
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "ПІБ"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_patient_view_search
+msgid "ПІБ або телефон"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_history__patient_id
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__patient_id
+#: model:res.groups,name:hr_hospital.group_hospital_patient
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Пацієнт"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.act_window,name:hr_hospital.action_hospital_patient
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__patient_ids
+#: model:ir.model.fields,field_description:hr_hospital.field_mass_reassign_doctor_wizard__patient_ids
+#: model:ir.model.fields,field_description:hr_hospital.field_visit_report_wizard__patient_ids
+msgid "Пацієнти"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Пацієнти лікаря"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Пацієнтів немає"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.mass_reassign_doctor_wizard_form
+msgid "Перевизначити"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.act_window,name:hr_hospital.mass_reassign_doctor_wizard_action
+msgid "Перевизначити персонального лікаря"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__personal_doctor_id
+msgid "Персональний лікар"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease_report_wizard__date_to
+msgid "По"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.visit_report_wizard_form
+msgid "Показати візити"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor_category__sequence
+msgid "Послідовність"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_visit_report_wizard__date_from
+msgid "Початок періоду"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_doctor_view_kanban
+msgid "Редагувати"
+msgstr ""
+
+#. module: hr_hospital
+#: model:res.groups.privilege,name:hr_hospital.privilege_hospital
+msgid "Роль у лікарні"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_visit__state__cancelled
+msgid "Скасовано"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_disease_report_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:hr_hospital.mass_reassign_doctor_wizard_form
+#: model_terms:ir.ui.view,arch_db:hr_hospital.visit_report_wizard_form
+msgid "Скасувати"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.server,name:hr_hospital.hospital_visit_action_cancel_overdue
+msgid "Скасувати протерміновані"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Спеціальність:"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Статус"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__state
+msgid "Статус візиту"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__gender
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_medic_info__gender
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__gender
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Стать"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_disease_report_wizard_view_form
+msgid "Сформувати"
+msgstr ""
+
+#. module: hr_hospital
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Тел.:"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_doctor__phone
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_medic_info__phone
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_patient__phone
+#: model_terms:ir.ui.view,arch_db:hr_hospital.hospital_patient_view_search
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Телефон"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_visit__disease_id
+#: model:ir.model.fields,field_description:hr_hospital.field_visit_report_wizard__disease_id
+#: model_terms:ir.ui.view,arch_db:hr_hospital.report_hospital_doctor
+msgid "Хвороба"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.actions.act_window,name:hr_hospital.action_hospital_disease
+#: model:ir.model.fields,field_description:hr_hospital.field_hospital_disease_report_wizard__disease_ids
+msgid "Хвороби"
+msgstr ""
+
+#. module: hr_hospital
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_doctor__gender__male
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_medic_info__gender__male
+#: model:ir.model.fields.selection,name:hr_hospital.selection__hospital_patient__gender__male
+msgid "Чоловік"
+msgstr ""
